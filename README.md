@@ -56,7 +56,6 @@ Given `t1 = (10, 20, 30)` and `t2 = (40, 50, 60)`:
 
 | File Name | Description | 
 | ----- | ----- | 
-| `Python Funda Assignment 1_ Data Structures - Strings & Tuples.pdf` | Assignment prompt and task instructions. | 
 | `Python_Basics.ipynb` | Jupyter / Google Colab notebook containing Python code and outputs. | 
 | `README_Python_Assignment1.md` | Project documentation and overview for GitHub. | 
 
